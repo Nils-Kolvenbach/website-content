@@ -1,0 +1,8 @@
+# Ignore all hidden files and folders...
+.*
+# ...but these
+!/.gitignore
+!/.gitattributes
+!/**/.gitkeep
+
+# elek.io related ignores

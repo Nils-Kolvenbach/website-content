@@ -1,0 +1,19 @@
+{
+  "objectType": "project",
+  "id": "32ba1a3c-c775-4ff0-b5cd-08c71edfe18b",
+  "created": "2025-09-22T12:55:46.351Z",
+  "updated": null,
+  "coreVersion": "0.14.4",
+  "name": "nils-kolvenbach.dev",
+  "description": "Personal website",
+  "version": "0.0.1",
+  "status": "todo",
+  "settings": {
+    "language": {
+      "default": "de",
+      "supported": [
+        "de"
+      ]
+    }
+  }
+}
