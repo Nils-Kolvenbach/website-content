@@ -1,0 +1,107 @@
+{
+  "objectType": "collection",
+  "id": "57cde539-fe26-40e7-b117-3aae2deece1e",
+  "created": "2025-09-22T13:46:26.727Z",
+  "updated": null,
+  "name": {
+    "singular": {
+      "de": "Berufserfahrung",
+      "en": "Professional experience"
+    },
+    "plural": {
+      "de": "Berufserfahrungen",
+      "en": "Professional experiences"
+    }
+  },
+  "slug": {
+    "singular": "",
+    "plural": ""
+  },
+  "description": {
+    "de": "Im Laufe der Jahre gesammelte Berufserfahrung.",
+    "en": "Professional experience gained over the years."
+  },
+  "icon": "home",
+  "fieldDefinitions": [
+    {
+      "id": "90406ab4-940b-47bd-a8a3-0495842fe230",
+      "label": {
+        "de": "Titel",
+        "en": "Title"
+      },
+      "description": {
+        "de": "Offizielle Bezeichnung einer beruflichen Tätigkeit, die im Arbeitsvertrag und in Stellenanzeigen steht",
+        "en": "Official designation of a professional activity that appears in employment contracts and job advertisements"
+      },
+      "isRequired": true,
+      "isDisabled": false,
+      "isUnique": false,
+      "inputWidth": "12",
+      "valueType": "string",
+      "defaultValue": null,
+      "fieldType": "text",
+      "min": null,
+      "max": 250
+    },
+    {
+      "id": "ab771cd3-67a8-4103-9584-c767471a2df8",
+      "label": {
+        "de": "Unternehmen",
+        "en": "Company"
+      },
+      "description": {
+        "de": "Name des Unternehmens",
+        "en": "Name of the company"
+      },
+      "isRequired": true,
+      "isDisabled": false,
+      "isUnique": false,
+      "inputWidth": "12",
+      "valueType": "string",
+      "defaultValue": null,
+      "fieldType": "text",
+      "min": null,
+      "max": 250
+    },
+    {
+      "id": "89afa5cf-f5ed-41d0-904b-06da6db92889",
+      "label": {
+        "de": "Standort",
+        "en": "Location"
+      },
+      "description": {
+        "de": "Ort der Arbeit",
+        "en": "Place of work"
+      },
+      "isRequired": true,
+      "isDisabled": false,
+      "isUnique": false,
+      "inputWidth": "12",
+      "valueType": "string",
+      "defaultValue": null,
+      "fieldType": "text",
+      "min": null,
+      "max": 250
+    },
+    {
+      "id": "776a51d5-d650-4191-b86e-7d19a3881375",
+      "label": {
+        "de": "Beschreibung",
+        "en": "Description"
+      },
+      "description": {
+        "de": "Beschreibung der Arbeit",
+        "en": "Description of the work"
+      },
+      "isRequired": true,
+      "isDisabled": false,
+      "isUnique": false,
+      "inputWidth": "12",
+      "valueType": "string",
+      "defaultValue": null,
+      "fieldType": "textarea",
+      "min": null,
+      "max": null
+    }
+  ]
+}
